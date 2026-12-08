@@ -1,0 +1,3 @@
+import ToolPage from "../components/ToolPage";
+import { post } from "../services/api";
+export default function Interview(){return <ToolPage title="AI Mock Interview" description="Generate realistic interview questions for your target role and experience level." fields={[{name:"role",label:"Target role",placeholder:"Software Developer"},{name:"type",label:"Interview type",placeholder:"technical, HR or mixed"},{name:"experience",label:"Experience level",placeholder:"fresher"}]} run={v=>post("/interview/questions",v)} render={r=><>{r.questions?.map((q,i)=><div className="milestone" key={q.id||i}><b>{i+1}. {q.question}</b><p className="muted small">{q.category}</p><p>{q.whatInterviewerAssesses}</p><p><b>Answer tips:</b> {q.answerTips}</p></div>)}</>}/>}
