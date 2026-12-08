@@ -1,4 +1,4 @@
-# AI SkillSync — Groq API Edition
+# AI SkillSync 
 
 Advanced MERN starter project using **Groq API only** for AI features. No Python, FastAPI, spaCy, or custom ML model is included.
 
